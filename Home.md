@@ -1,6 +1,6 @@
 Welcome to the Hypertrons wiki!
 
-The wiki is used to record some basic informations about Hypertrons community.
+The wiki is used to record some basic information about Hypertrons community.
 
 The content contains
 
