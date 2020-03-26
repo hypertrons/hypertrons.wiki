@@ -1,6 +1,6 @@
 This weekly meeting is maintained by Hypertrons team and public.
 
-## Weekly meeting 2020-03-26 19:30 UTC+8
+## 2020-03-26 19:30 UTC+8
 
 - Meeting entry: https://zoom.com.cn/j/632533906
 - Attendees
