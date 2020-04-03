@@ -5,7 +5,7 @@ This weekly meeting is maintained by Hypertrons team and public.
 - Meeting entry: https://zoom.com.cn/j/632533906
 - Attendees
   - (On duty) @WuShaoling
-  - @WilliamJiang @will-ww @frank-zsy @GoodMeowing @liwen-tj @heming666
+  - @WilliamJiang @will-ww @frank-zsy @GoodMeowing @liwen-tj @heming6666
 - Notes
   - (@WuShaoling) Current problems
     - Docs should be completed.
