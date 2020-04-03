@@ -4,7 +4,7 @@ This weekly meeting is maintained by Hypertrons team and public.
 
 - Attendees
   - @WuShaoling(On duty)
-  - @WilliamJiang @will-ww @frank-zsy @GoodMeowing @liwen-tj @heming666
+  - @WilliamJiang @will-ww @frank-zsy @GoodMeowing @liwen-tj @heming6666
 - Notes
   - (@WuShaoling)
     - Introduce the project structure of the [cla-assistant](https://github.com/cla-assistant/cla-assistant) and the operating mechanism.
