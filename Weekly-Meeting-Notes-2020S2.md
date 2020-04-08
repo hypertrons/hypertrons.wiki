@@ -18,7 +18,7 @@ This weekly meeting is maintained by Hypertrons team and public.
   - (@GoodMeowing)
     - Introduce the API of Gitee platform.
     - Discuss how to implement cross-platform CLA check, including user system, database.
-  - (@heming666)
+  - (@heming6666)
     - Discuss the progress of the document.
 
 - New issue(s)
