@@ -26,6 +26,6 @@ This weekly meeting is maintained by Hypertrons team and public.
     - Introduce the meeting strategy of CHAOSS.
 - Weekly Meeting Notes 2020S4
   - Host: @GoodMeowing
-  - Meeting entry: https://zoom.com.cn/j/881422073
+  - Meeting entry: https://zoom.com.cn/j/69542140693
   - Agenda: https://shimo.im/docs/kw9dgpCg9KHr6gwk
 - We sincerely welcome those who are interested in the hypertrons project to participate in the meeting.
